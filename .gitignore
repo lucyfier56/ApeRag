@@ -168,3 +168,42 @@ local-storage
 cursorplans
 celerybeat-schedule.db
 frontend/node_modules/
+
+# Next.js build artifacts
+.next/
+out/
+.next-env
+web/.next/
+web/out/
+
+# Node.js dependencies
+web/node_modules/
+node_modules/
+
+# Tiktoken cache
+.cache/tiktoken/
+
+# Environment files (additional protection)
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Log files
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Editor backup files
+*.swp
+*.swo
+*~
+.*.sw?
+
+# macOS
+.AppleDouble
+.LSOverride
+
+# Ruff cache
+.ruff_cache/
